@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: reforest-ia
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python reforest_ia.py"
+    healthCheckPath: /
